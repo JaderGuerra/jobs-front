@@ -1,0 +1,40 @@
+@import "tailwindcss";
+:root {
+  
+  --color-primary: #0061AD;
+  --color-primary-light: #61A5FA;
+  --color-secondary: #1E293B;
+  --color-secondary-hover: #A0ACC2;
+  --color-tertiary: #F1F5F9;
+  --color-neutral: #717783;
+  --color-background: #F9F9FF;
+
+  /* ***** */
+  --color-border: #DDE1E6;
+  --color-text-main: #121619;
+  --color-text-muted: #697077;
+
+  /* Semantic Colors */
+  --color-success: #24A148;
+  --color-error: #DA1E28;
+  --color-warning: #F1C21B;
+  --color-info: #0043CE;
+
+  /* Tags (Status) */
+  --status-draft: #E0E0E0;
+  --status-completed: #DEFBE6;
+  --status-abandoned: #FFF1F1;
+}
+
+@theme {
+  --font-sans: var(--font-ubuntu);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-primary);
+}
+
+button {
+  cursor: pointer !important;
+}
